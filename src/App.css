@@ -1,0 +1,547 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+  background-color:black;
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Blur background image */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;    
+  width: 100%;
+  height: 100%;
+  background: url('../src/assets/file_00000000997461fd892131c5e3c6e728\ \(1\).png') no-repeat center center/cover;
+  filter: blur(5px) brightness(0.9);
+  z-index: -1;
+}
+/*...................... Home Section..................... */
+.home-section {
+  text-align: center;
+  padding: 97px 60px;
+ height: 45vh;
+  backdrop-filter: blur(6px);
+  color: white;
+}
+
+.profile-pic {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 3px solid #ffcc00;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+ 
+}
+
+
+.social-links a:hover {
+  transform: scale(1.2);
+}
+
+/* .....................appp uses............... */
+.apps-grid {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.app-card {
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  transition: transform 0.2s ease;
+}
+
+.app-card:hover {
+  transform: scale(1.05);
+}
+
+.app-logo {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.apps-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  background: rgb(0, 247, 0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 2rem;
+}
+
+/* ....................ABAOUT...................................... */
+.about-section {
+  padding: 7rem 1rem;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  color: #bbf45f;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.about-image {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* .......................................Services............................................... */
+.services-section {
+  padding: 6rem 1rem;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.services-heading {
+  font-size: 2rem;
+  font-weight: bold;
+background-color:  #ff1313;;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 2rem;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem 1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.service-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.service-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.service-card p {
+  font-size: 1rem;
+  color: #666;
+}
+/* ................................................contact us................................ */
+.contact-section {
+  padding: 5rem 1rem;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.contact-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  background: rgb(229, 31, 31);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 1.5rem;
+}
+
+.contact-info p {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.contact-info a {
+  color: #333;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.social-links {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  font-size: 2rem;
+}
+
+.social-links a {
+  transition: transform 0.2s ease;
+}
+
+.social-links a:hover {
+  transform: scale(1.2);
+}
+
+/*........................ ===== Footer Styles =====............................. */
+.footer {
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+  padding: 1rem 0;
+  text-align: center;
+
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+
+}
+
+.footer .highlight {
+  color: #d4009f;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    padding: 0 1rem;
+    font-size: 0.85rem;
+  }
+}
+
+
+/* .......................................Navbar container........................................ */
+
+.navbar {
+  background-color: #ffffff; /* dark blue */
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+ 
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+}
+
+/* Logo */
+.navbar-logo {
+  height: 60px;
+  cursor: pointer;
+}
+
+/* Nav menu - desktop */
+.nav-menu {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-item {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-item:hover {
+  color: #f83838; 
+}
+
+.nav-icon {
+  display: none;
+  cursor: pointer;
+}
+
+/* Hamburger bars */
+.hamburger {
+  width: 25px;
+  height: 20px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hamburger span {
+  display: block;
+  height: 3px;
+  background: rgb(0, 0, 0);
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+/* Hamburger open animation */
+.hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .nav-menu {
+    position: fixed;
+    top: 77px; /* below navbar */
+  
+    background-color: #ffffff;
+    height: calc(100vh - 60px);
+    width: 200px;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1.5rem;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+  }
+
+  .nav-menu.open {
+    transform: translateX(0);
+  }
+
+  .nav-icon {
+    display: block;
+  }
+}
+/* responsive.... */
+/* Responsive Styles */
+
+/* For tablets and below */
+@media (max-width: 992px) {
+  .home-section {
+    padding: 120px 30px;
+  }
+
+  .profile-pic {
+    width: 160px;
+    height: 160px;
+  }
+
+  .social-links a {
+    font-size: 28px;
+    padding: 30px;
+  }
+
+  .apps-grid {
+    gap: 1rem;
+  }
+
+  .about-container {
+    gap: 1rem;
+  }
+
+  .about-text, .about-image {
+    min-width: auto;
+    flex: 1 1 100%;
+  }
+
+  .about-image img {
+    max-width: 90%;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .service-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .contact-info p {
+    font-size: 1.1rem;
+  }
+}
+
+/* For mobile phones */
+@media (max-width: 480px) {
+  .home-section {
+    padding: 100px 15px;
+  }
+
+  .profile-pic {
+    width: 140px;
+    height: 140px;
+  }
+
+  .social-links a {
+    font-size: 24px;
+    padding: 20px;
+  }
+
+  .apps-section h2 {
+    font-size: 1.6rem;
+  }
+
+  .about-text h2 {
+    font-size: 1.5rem;
+  }
+
+  .about-text p {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .services-heading,
+  .contact-heading {
+    font-size: 1.5rem;
+  }
+
+  .service-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .service-card p {
+    font-size: 0.9rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 0 1rem;
+  }
+
+  .nav-menu {
+    width: 100%;
+    height: calc(100vh - 60px);
+  }
+  
+  .nav-menu.open {
+    transform: translateX(0);
+  }
+
+  .nav-icon {
+    padding: 10px;
+  }
+  
+  /* Increase tap target size for social links */
+  .social-links {
+    font-size: 1.8rem;
+    gap: 1rem;
+  }
+}
+/* ...............animations */
+/* Smooth animations & hover effects added */
+html {
+  scroll-behavior: smooth;
+}
+
+.profile-pic {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.profile-pic:hover {
+  transform: scale(1.05) rotate(2deg);
+  box-shadow: 0 0 25px rgba(255, 204, 0, 0.8);
+}
+
+.social-links a {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.social-links a:hover {
+  transform: scale(1.2);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+}
+
+.app-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.app-card:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 255, 100, 0.3);
+}
+
+.about-image img {
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+.about-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 204, 0, 0.5);
+}
+
+.service-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.service-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 25px rgba(255, 0, 0, 0.2);
+}
+
+.nav-item {
+  position: relative;
+}
+.nav-item::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background-color: #f83838;
+  transition: width 0.3s ease;
+}
+.nav-item:hover::after {
+  width: 100%;
+}
+
+.footer {
+  transition: background-color 0.3s ease;
+}
+.footer:hover {
+  background-color: #f4f4f4;
+}
